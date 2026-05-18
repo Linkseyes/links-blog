@@ -21,7 +21,7 @@ And that’s how I decided to transform the card game Scoundrel into a video gam
 
 # How I Decided to Make the Game
 
-Prior to this project, my friend [Robin](https://x.com/RobinsSecret) had been talking a lot about Godot, so naturally I wanted to try it out. When I mentioned this project to her, she also said that Godot’s documentation was really good and that I should check it out.
+Prior to this project, my friend [Robin](https://x.com/RobinsSecret) had been talking a lot about Godot, so naturally I wanted to try it out. When I mentioned this project to them, they added that Godot’s documentation was really good and that I should check it out.
 
 I took that as a challenge and decided to add a rule to this project:
 
@@ -32,7 +32,7 @@ I took that as a challenge and decided to add a rule to this project:
 
 # The Process of Making the Game
 
-Godot’s documentation has a 2D game tutorial that I used to learn the basics of the engine. Since Godot has a workflow similar to Unity, with nodes and scripts acting like components, I was able to build a basic skeleton of the game pretty quickly.
+Godot’s documentation has a 2D game tutorial (so not a YouTube tutorial hehe) that I used to learn the basics of the engine. Since Godot has a workflow similar to Unity, with nodes and scripts acting like components, I was able to build a basic skeleton of the game pretty quickly.
 
 This included the core mechanics of the game:
 

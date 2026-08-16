@@ -1,0 +1,28 @@
+---
+.title = "Pixel Album",
+.date = @date("2026-04-27"),
+.author = "links",
+.layout = "index.shtml",
+.draft = false,
+--- 
+
+[]($section.id('title1').attrs('gallery-title'))
+### <green>Drawing of the day</green>
+
+[]($section.attrs('album'))
+
+[- Orange 32x32 -](<$image.asset("drawing/daily_draw_007_food_i_like.png")>)
+[- Snail 16x16 -](<$image.asset("drawing/daily_draw_006_snail.png")>)
+[- Stranger Things 128x64 -](<$image.asset("drawing/daily_draw_005_stranger_things.png")>)
+[- Bee 32x32 -](<$image.asset("drawing/daily_draw_004_bee.png")>)
+[- Hoppip 32x32 -](<$image.asset("drawing/daily_draw_003_hoppip.png")>)
+[- Gato 32x32 -](<$image.asset("drawing/daily_draw_002_gato.png")>)
+[- Bulbasaur 64x64 -](<$image.asset("drawing/daily_draw_001_bulbassaur.png")>)
+
+[]($section.id('title2').attrs('gallery-title'))
+### <green>Requests from friends</green>
+
+[]($section.attrs('album'))
+
+[- Minecraft Server Logo 64x64 -](<$image.asset("drawing/minecraft_logo.png")>)
+[- Factory Tilemap 40x40 26 tiles -](<$image.asset("drawing/fe-like-factory-tilemap.png")>)

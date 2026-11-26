@@ -8,10 +8,11 @@
 
 []($section.attrs('two-cols'))
 
-My name is Links. I'm a 21y/o game developer from Portugal. I love programming, watching anime and play videogames.
+My name is Links. I'm a 22y/o game developer from Portugal. I love programming, watching anime and play videogames.
 <br><br>
 This is my personal website, made from a fork of [rowobin.dev](https://rowobin.dev/), go check them out. Feel free to check out my [blog posts](/blog) about my current and upcoming projects.
 <br><br>
+I post my games to play on my [itch.io](https://colega-links.itch.io) page. Check it out when you have the time! 
 [github](https://github.com/Linkseyes) [x/twtr](https://x.com/colega_links)
 
 [](<$image.siteAsset("colega_links_256x256.png")>)

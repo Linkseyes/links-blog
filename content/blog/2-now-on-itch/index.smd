@@ -40,7 +40,7 @@ I added plenty of keys to the game so that it can be played fully on keyboard:
 - 'q' uses the "next" ability to spawn the next 3 cards once you are down to one
 - 'e' uses the "rerol" ability to rerol the current room (unless it is on cooldown)
 
-[]($video.asset("keyboard.mp4").loop(true).autoplay(true))
+[]($video.asset("keyboard.mp4").loop(true).autoplay(true).attrs('big-img'))
 
 ### New effects
 
